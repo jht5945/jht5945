@@ -11,6 +11,3 @@ This is Hatter Jiang's personal page
 - 📮  Contact me via: ![](https://cdn.hatter.ink/doc/8044_B96883DDF42D2404AFF6D53096ED7598/hatter-at-jiang-family-email.svg)
 - 📝  Read more about me https://hatterjiang.org/ and more my websites https://hatter.me/
 
-
-_Generate your own BTC address: https://git.hatter.ink/hatter/simple-rust-tests/src/branch/master/btc-address_
-
